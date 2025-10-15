@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>INEZA QUEEN Leah — Personal Website</title>
+  <meta name="description" content="Personal website for INEZA QUEEN Leah. Portfolio, skills, contact and social links." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.png" />
+</head>
+<body>
+  <!-- ====== HEADER / NAVBAR ====== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">INEZA QUEEN Leah</a>
+
+      <!-- Mobile hamburger -->
+      <button id="nav-toggle" class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav id="primary-navigation" class="nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ====== HERO / HOME ====== -->
+  <main id="home" class="hero" role="main">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Hello — I'm INEZA QUEEN Leah</h1>
+        <p class="lead">Trainee data analyst & aspiring full-stack developer. I love building clean digital experiences and data-driven stories.</p>
+        <p class="cta-row">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn btn-outline" href="#contact">Contact Me</a>
+        </p>
+        <p class="social-inline" aria-hidden="false">
+          <!-- Replace # with your real social URLs -->
+          <a href="#" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a> ·
+          <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a> ·
+        </p>
+      </div>
+
+      <!-- Optional profile image -->
+      <div class="hero-image" aria-hidden="true">
+        <img src="IMG_20250908_221756_245.webp" alt="Profile picture placeholder" />
+      </div>
+    </div>
+  </main>
+
+  <!-- ====== ABOUT ====== -->
+  <section id="about" class="section about container">
+    <h2>About Me</h2>
+    <p>
+      I'm a trainee data analyst at a company that imports specialty cheeses and sells to restaurants and specialist delicatessens in the UK.
+      I enjoy using data to answer business questions and creating practical web interfaces. I'm currently learning more about Python, SQL and front-end development.
+    </p>
+
+    <div class="two-col">
+      <div>
+        <h3>Interests</h3>
+        <ul>
+          <li>Data visualisation & analysis</li>
+          <li>Full-stack web development</li>
+          <li>UX / UI and accessibility</li>
+          <li>Photography & food</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What I bring</h3>
+        <ul>
+          <li>Attention to detail and clear documentation</li>
+          <li>Ability to learn fast and collaborate</li>
+          <li>Beginner-friendly, practical code</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SKILLS ====== -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <div class="skill-card">
+          <h4>Languages</h4>
+          <p>Python, JavaScript, HTML, CSS</p>
+        </div>
+        <div class="skill-card">
+          <h4>Data</h4>
+          <p>Excel, SQL, pandas (Python), simple dashboards</p>
+        </div>
+        <div class="skill-card">
+          <h4>Tools</h4>
+          <p>Git, GitHub, VS Code, Figma (basic)</p>
+        </div>
+        <div class="skill-card">
+          <h4>Soft skills</h4>
+          <p>Documentation, collaboration, problem solving</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROJECTS ====== -->
+  <section id="projects" class="section projects container">
+    <h2>Projects</h2>
+
+    <div class="project-list">
+      <!-- Project 1 -->
+      <article class="project">
+        <h3>Daily To-Do App (school assignment)</h3>
+        <p>Simple to-do list with add/remove tasks. Built as part of a BTEC assignment — HTML, CSS, JavaScript.</p>
+        <p class="project-links">
+          <a href="#" target="_blank" rel="noopener noreferrer">GitHub Repo</a> ·
+          <a href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+        </p>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project">
+        <h3>Tournament Scoring System (Python + Tkinter)</h3>
+        <p>Desktop app prototype for managing team & individual scores at a college tournament.</p>
+        <p class="project-links">
+          <a href="#" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+        </p>
+      </article>
+
+      <!-- Add your real projects here -->
+    </div>
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+  <section id="contact" class="section contact container" aria-labelledby="contact-heading">
+    <h2 id="contact-heading">Contact</h2>
+    <p>If you'd like to work together or ask a question, drop a short message below or use the email address.</p>
+
+    <div class="contact-grid">
+      <form id="contact-form" class="contact-form" novalidate>
+        <label>
+          <span class="label-text">Name</span>
+          <input type="text" name="name" id="name" required />
+        </label>
+        <label>
+          <span class="label-text">Email</span>
+          <input type="email" name="email" id="email" required />
+        </label>
+        <label>
+          <span class="label-text">Message</span>
+          <textarea name="message" id="message" rows="5" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="form-status" class="sr-only" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-info" aria-hidden="false">
+        <h3>Contact Info</h3>
+        <p>Email: <a href="mailto:inezaqueen15@gmail.com">inezaqueen15@gmail.com</a></p>
+        <p>Phone Number: <a href="call: 0795609930">0795609930</a></p>
+        <p>Location: Kigali, Rwanda</p>
+
+        <h4>Social</h4>
+        <ul class="social-list">
+          <li><a href="#" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="#" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> INEZA QUEEN Leah. All rights reserved.</p>
+      <p class="footer-rights">Built with ❤️ • <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js" defer></script>
+</body>
+</html>
